@@ -43,6 +43,8 @@ java -cp out Main
 5. Exit—data is persisted in `data/` and reloaded on next launch.
 
 ## Sample Output
+<img width="263" height="317" alt="image" src="https://github.com/user-attachments/assets/d1ff3305-94f9-4155-87cf-fe641552de3e" />
+
 ```text
 --- Balances for kaikhali ---
 Supriyo gets back: Rs. 135.50
